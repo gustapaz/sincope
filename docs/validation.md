@@ -18,7 +18,11 @@
 
 Hospedagem estática de repositório público no GitHub Pages, disponível no GitHub Free conforme documentação oficial consultada: https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages. Nenhum cartão, faturamento, trial, conta de jogador ou API de consumo foi ativado. Sem backend/placar global. Recordes locais podem ser alterados pelo usuário e não são uma competição confiável online.
 
-Antes de publicar: revisar staged/configuração/lockfile, examinar staged/histórico/export com Gitleaks confiável externo, confirmar remote e identidade. Verificação remota e campanha pública são registradas na atualização final desta evidência.
+- Implementação publicada no commit `4720717f90b44211881dd3263986a891b6d91a8f`; testes/auditoria/build/deploy aprovados no run `41455114983`. O acabamento posterior altera somente documentos, screenshots e normalização de fim de linha da licença distribuída; JavaScript/CSS de produção permanecem iguais.
+- Campanha Sereno completa jogada também em https://gustapaz.github.io/sincope/: seis frases, 3.900 pontos, zero erros, solo, código 6143. Reinício, pausa, Escape, retomada e recorde mantido após reload conferidos na demo. Evidências `public-victory.png` e `public-gameplay.png`. Contratempo inteiro foi validado localmente em viewport móvel, não alegado como campanha pública integral.
+- HTML, JS, CSS e favicon públicos comparados byte a byte ao build local: iguais. Texto de licença também equivalente após normalização de fim de linha; arquivo padronizado para LF no acabamento. Recibo de hashes fora do repositório, sem dados de conta. Export contém somente cinco arquivos públicos, sem testes, docs, fontes TS, `.git` ou segredos.
+- Gitleaks 8.30.1 com configuração confiável externa ao projeto e sem supressões locais: staged antes do commit, histórico completo, build e clone remoto novo sem achados de segredos. Revisão manual da lista de arquivos, configuração, lockfile e workflow. Mudanças finais documentais passam novamente pela verificação antes do push.
+- Confirmados repositório público `gustapaz/sincope`, secret scanning/push protection/alertas e atualizações de segurança gratuitos habilitados; somente `gustapaz` na API de contribuidores. Autor e committer `Gustavo Paz <96732649+gustapaz@users.noreply.github.com>`, sem coautores adicionados. Sem faturamento/cartão contratado.
 
 ## Limites
 

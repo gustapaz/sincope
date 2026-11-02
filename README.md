@@ -6,6 +6,8 @@
 
 Um jogo de memória audiovisual com cinco timbres e um instrumento original. Observe a frase, devolva as notas e inverta a ordem quando indicado. Não é um teste de velocidade: o tempo de resposta é livre.
 
+![Síncope na demonstração publicada](docs/public-gameplay.png)
+
 ## O que está completo
 
 - **Sereno:** seis frases de 3–8 notas; frases 3 e 6 invertidas.
