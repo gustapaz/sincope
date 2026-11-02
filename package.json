@@ -1,0 +1,21 @@
+{
+  "name": "sincope",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Jogo de memória audiovisual com frases invertidas e instrumento original.",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 4179",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4179",
+    "test": "node --test tests/*.test.ts"
+  },
+  "dependencies": {
+    "solid-js": "1.9.18"
+  },
+  "devDependencies": {
+    "typescript": "7.0.2",
+    "vite": "8.3.5",
+    "vite-plugin-solid": "2.11.15"
+  }
+}
